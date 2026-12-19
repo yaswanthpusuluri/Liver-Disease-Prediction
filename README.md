@@ -175,7 +175,7 @@ The application provides a simple and interactive interface where users can ente
 
 ## Home Page
 
-> *(Add screenshot here)*
+
 
 ![Home Page](images/home_page.png)
 
@@ -183,7 +183,7 @@ The application provides a simple and interactive interface where users can ente
 
 ## Patient Input Form
 
-> *(Add screenshot here)*
+
 
 ![Patient Form](images/patient_form.png)
 
@@ -191,7 +191,7 @@ The application provides a simple and interactive interface where users can ente
 
 ## Prediction Result
 
-> *(Add screenshot here)*
+
 
 ![Prediction Result](images/prediction_result.png)
 
